@@ -1,16 +1,20 @@
-## Hi there 👋
+# Asher Duben
 
-<!--
-**boss328/boss328** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Applied AI & Full-Stack Software Engineer** · San Diego, California
 
-Here are some ideas to get you started:
+I build software that turns complex operational requirements into reliable, usable products. I have five years of software development experience, with a focus on data-intensive applications, API integrations, workflow automation, and AI-assisted engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Engineering focus
+- Full-stack applications — TypeScript, React, Python
+- API integration and structured data workflows
+- Business automation, validation, and reporting
+- Automated testing, regression prevention, and maintainable delivery
+
+### Selected work
+- **B2B workflow automation:** structured intake and validation of incoming operational data for an electronics business.
+- **Agricultural data software:** application engineering for field data, mapping, and reporting workflows.
+- **Food access software:** development of a tested bilingual planning and partner-operations beta.
+
+Much of my recent work is in private repositories because it involves proprietary or client software. I can discuss relevant architecture, decisions, and non-confidential examples during technical interviews.
+
+[LinkedIn](https://www.linkedin.com/in/asher-duben-797a34194/)
